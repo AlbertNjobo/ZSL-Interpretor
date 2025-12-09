@@ -1,0 +1,8 @@
+{
+  "name": "ZSL Interpreter",
+  "description": "A real-time Zimbabwe Sign Language interpreter using MediaPipe and Gemini Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
